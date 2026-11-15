@@ -1,0 +1,5 @@
+{"token":"safe_left_example","navigation_command":"left","ego_speed_mps":8.0,"route_lane_change_needed":true,"left_lane_exists":true,"left_lane_change_legal":true,"left_gap_safe":true,"left_rear_ttc_s":5.0}
+{"token":"unknown_left_gap_example","navigation_command":"left","ego_speed_mps":7.5,"route_lane_change_needed":true,"left_lane_exists":true,"left_lane_change_legal":true,"left_gap_safe":null}
+{"token":"close_lead_example","navigation_command":"straight","ego_speed_mps":10.0,"lead_vehicle_distance_m":6.0,"following_too_close":true}
+{"token":"missed_route_example","navigation_command":"right","ego_speed_mps":4.0,"route_lane_change_needed":true,"right_lane_exists":true,"right_lane_change_legal":false,"right_gap_safe":false,"route_missed":true}
+{"token":"emergency_example","navigation_command":"straight","ego_speed_mps":3.0,"emergency_stop_required":true}
